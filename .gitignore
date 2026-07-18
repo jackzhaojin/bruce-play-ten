@@ -1,0 +1,4 @@
+.claude/
+.playwright-cli/
+.playwright-mcp/
+.DS_Store
